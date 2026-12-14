@@ -25,6 +25,7 @@ const en: Dictionary = {
     value3: "Share once, help continuously",
     signup: "Sign up",
     login: "Log in",
+    otherProjects: "Other projects:",
   },
   auth: {
     login: {

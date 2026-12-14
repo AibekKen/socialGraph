@@ -25,6 +25,7 @@ const kk: Dictionary = {
     value3: "Бір рет бөлісіп, үнемі көмектесесіз",
     signup: "Тіркелу",
     login: "Кіру",
+    otherProjects: "Басқа жобалар:",
   },
   auth: {
     login: {

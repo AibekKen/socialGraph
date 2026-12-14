@@ -4,6 +4,14 @@ import Link from "next/link";
 import { useTranslation } from "@/lib/i18n/LanguageProvider";
 import AppHeader from "@/components/AppHeader";
 
+// Aibek's other projects, linked from the landing page footer.
+const OTHER_PROJECTS = [
+  { href: "https://space.kenzcore.com/", name: "Kenzcore Space" },
+  { href: "https://kenzcore.com/", name: "kenzcore AI Studio" },
+  { href: "https://ai.kenzcore.com/", name: "Kenzcore AI" },
+  { href: "https://jasyr.app/", name: "Jasyr" },
+] as const;
+
 function NetworkPreview() {
   const { t } = useTranslation();
   return (
@@ -135,6 +143,18 @@ export default function LandingContent() {
         </div>
       </div>
       </div>
+
+      <footer className="shrink-0 border-t border-gray-200 px-4 py-2 text-center text-xs text-gray-500 md:py-4">
+        <span>{t.landing.otherProjects}</span>{" "}
+        {OTHER_PROJECTS.map((p, i) => (
+          <span key={p.href}>
+            {i > 0 && " · "}
+            <a href={p.href} target="_blank" rel="noopener" className="hover:text-indigo-600 hover:underline">
+              {p.name}
+            </a>
+          </span>
+        ))}
+      </footer>
     </div>
   );
 }

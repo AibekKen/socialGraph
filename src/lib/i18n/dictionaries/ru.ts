@@ -23,6 +23,7 @@ const ru: {
     value3: string;
     signup: string;
     login: string;
+    otherProjects: string;
   };
   auth: {
     login: {
@@ -193,6 +194,7 @@ const ru: {
     value3: "Поделились раз — помогаете постоянно",
     signup: "Зарегистрироваться",
     login: "Войти",
+    otherProjects: "Другие проекты:",
   },
   auth: {
     login: {
